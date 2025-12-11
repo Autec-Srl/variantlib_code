@@ -1,0 +1,3 @@
+[submodule "QmhSupport"]
+	path = QmhSupport
+	url = https://github.com/Autec-Srl/QmhSupport.git
